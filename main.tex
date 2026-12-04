@@ -1,10 +1,10 @@
 % ---------------------------------------------------------------------------
-% Neudata Consulting Ltd — report template, STYLE 1 (Overleaf ready)
-% Matches the Neudata Quarto report: teal strip, navy cover band, striped tables.
+% Chisqor Consulting Ltd — report template, STYLE 1 (Overleaf ready)
+% Matches the Chisqor Quarto report: teal strip, navy cover band, striped tables.
 % For the PowerPoint-matching look, use [style2] — see main-style2.tex.
 % Other class options: report | proposal | note, draft, nocover
 % ---------------------------------------------------------------------------
-\documentclass[style1, report]{neudata}
+\documentclass[style1, report]{chisqor}
 
 \usepackage[style=authoryear, backend=biber, maxcitenames=2]{biblatex}
 \addbibresource{references.bib}
@@ -12,7 +12,7 @@
 \title{Report title}
 \subtitle{Short descriptive subtitle}
 \author{Analyst Name}
-\affiliation{Neudata Consulting Ltd}
+\affiliation{Chisqor Consulting Ltd}
 \client{Client organisation}
 \reference{NDC-2026-000}
 \confidentiality{Confidential}
@@ -54,7 +54,7 @@ Table~\ref{tab:summary} summarises the example data.
   \caption{Mean tooth length by supplement and dose (example data).}
   \label{tab:summary}
   \begin{tabular}{lrr}
-    \neudataheader \neudatath{Supplement} & \neudatath{Dose (mg/day)} & \neudatath{Mean length} \\
+    \chisqorheader \chisqorth{Supplement} & \chisqorth{Dose (mg/day)} & \chisqorth{Mean length} \\
     OJ & 0.5 & 13.2 \\
     VC & 0.5 &  8.0 \\
     OJ & 1.0 & 22.7 \\
@@ -65,7 +65,7 @@ Table~\ref{tab:summary} summarises the example data.
 \end{table}
 
 \subsection{Main analysis}
-Figure~\ref{fig:main} shows the relationship using the Neudata palette.
+Figure~\ref{fig:main} shows the relationship using the Chisqor palette.
 
 \begin{figure}[ht]
   \centering
@@ -78,9 +78,9 @@ Figure~\ref{fig:main} shows the relationship using the Neudata palette.
 
 Interpret the results, note limitations and set out recommendations.
 
-\begin{neudatanote}[Reproducibility]
+\begin{chisqornote}[Reproducibility]
   This report was generated from code. Software versions are listed in the appendix.
-\end{neudatanote}
+\end{chisqornote}
 
 \printbibliography[heading=bibnumbered]
 
@@ -89,6 +89,6 @@ Interpret the results, note limitations and set out recommendations.
 
 Supplementary tables, code listings and software versions.
 
-\neudatacopyrightpage
+\chisqorcopyrightpage
 
 \end{document}
